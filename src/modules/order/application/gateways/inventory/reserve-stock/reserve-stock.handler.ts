@@ -1,5 +1,5 @@
 import { Injectable } from '@nestjs/common'
-import { InventoryModuleApi } from '../../../../../../inventory/infrastructure/http/api'
+import { InventoryModuleApi } from '../../../../../inventory/infrastructure/http/api'
 
 @Injectable()
 export class InventoryModuleGatewayReserveStockHandler {

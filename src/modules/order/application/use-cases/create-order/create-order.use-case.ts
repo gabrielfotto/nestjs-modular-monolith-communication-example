@@ -1,5 +1,5 @@
 import { Injectable } from '@nestjs/common'
-import { InventoryModuleGatewayReserveStockHandler } from '../../../presentation/gateway/modules/inventory/reserve-stock/reserve-stock.handler'
+import { InventoryModuleGatewayReserveStockHandler } from '../../gateways/inventory/reserve-stock/reserve-stock.handler'
 
 import { CreateOrderInputDTO } from './create-order.dtos'
 
