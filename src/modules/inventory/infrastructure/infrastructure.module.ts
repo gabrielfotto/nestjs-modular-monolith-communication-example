@@ -1,10 +1,9 @@
 import { Module } from '@nestjs/common'
-import { ConfigModule } from '@nestjs/config'
-
+import { CommunicationModule } from '../../shared/infrastructure/communication/communication.module'
 import { InventoryModuleApi } from './http/api'
 
 @Module({
-	imports: [ConfigModule],
+	imports: [CommunicationModule],
 	providers: [InventoryModuleApi],
 	exports: [InventoryModuleApi],
 })
